@@ -1,0 +1,5 @@
+# robots.txt for The Red Velvet Hotel Samarpan
+User-agent: *
+Allow: /
+
+Sitemap: https://redvelvetsamarpan.com/sitemap.xml

@@ -1,0 +1,7 @@
+# macOS & IDE files
+.DS_Store
+.vscode/
+.idea/
+
+# Local logs
+*.log
